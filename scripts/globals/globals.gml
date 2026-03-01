@@ -1,0 +1,12 @@
+
+enum WORLD_MODES {
+	PHYSIC,
+	SPIRIT
+}
+
+global.WORLD_MODE = WORLD_MODES.PHYSIC
+
+enum BOX_TYPES {
+	PHYSIC = 0,
+	SPIRIT = 1
+}

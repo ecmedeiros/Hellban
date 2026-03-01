@@ -1,0 +1,1 @@
+obj_target.next_room = rm_menu

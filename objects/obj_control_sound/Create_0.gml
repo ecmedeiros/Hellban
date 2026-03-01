@@ -1,0 +1,1 @@
+audio_play_sound(snd_track,0,1)

@@ -1,0 +1,4 @@
+#macro GRID_SIZE 32
+#macro MOVE_COOLDOWN 10
+#macro GRID_WIDTH  24
+#macro GRID_HEIGHT 15
